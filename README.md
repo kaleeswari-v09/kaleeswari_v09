@@ -158,4 +158,3 @@
   <sub>💖 Thanks for stopping by, don't forget to leave a ⭐ 💖</sub>
 </div>
 
-<img width="921" height="1210" alt="photo" src="https://github.com/user-attachments/assets/b9c61a1b-deee-49ab-a2ff-98e2c6d09efb" />
