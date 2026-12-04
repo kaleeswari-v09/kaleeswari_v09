@@ -51,7 +51,7 @@
       <p>⚡ Fun fact: <b>I love speaking to school and village students to inspire them! 🎤</b></p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/kaleeswari-v09/kaleeswari-v09/main/photo.jpeg" alt="Kaleeswari V" width="100%">
+      <img src="https://github.com/user-attachments/assets/b9c61a1b-deee-49ab-a2ff-98e2c6d09efb" alt="Kaleeswari V" width="100%">
     </td>
   </tr>
 </table>
@@ -157,3 +157,5 @@
 <div align="center">
   <sub>💖 Thanks for stopping by, don't forget to leave a ⭐ 💖</sub>
 </div>
+
+<img width="921" height="1210" alt="photo" src="https://github.com/user-attachments/assets/b9c61a1b-deee-49ab-a2ff-98e2c6d09efb" />
