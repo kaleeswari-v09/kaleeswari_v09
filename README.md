@@ -79,7 +79,7 @@
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kaleeswari-v09&bg_color=0D1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&title_color=FF69B4&custom_title=Contribution%20Activity%20Graph" alt="Activity Graph" width="95%">
+  <img src="https://github-readme-stats.vercel.app/api?username=kaleeswari-v09&show_icons=true&theme=transparent&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&ring_color=FF69B4" alt="GitHub Stats" width="60%">
 </div>
 
 <br>
@@ -158,3 +158,7 @@
   <sub>💖 Thanks for stopping by, don't forget to leave a ⭐ 💖</sub>
 </div>
 
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=FFFFFF&animation=twinkling&fontAlignY=68" alt="Footer" width="100%">
+</div>
