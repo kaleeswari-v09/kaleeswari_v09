@@ -157,8 +157,3 @@
 <div align="center">
   <sub>💖 Thanks for stopping by, don't forget to leave a ⭐ 💖</sub>
 </div>
-
-<!-- ===================== FOOTER ===================== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FF69B4&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=FFFFFF&animation=twinkling&fontAlignY=68" alt="Footer" width="100%">
-</div>
