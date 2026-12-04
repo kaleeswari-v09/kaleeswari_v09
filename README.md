@@ -1,306 +1,529 @@
+&#x20;\<!-- ═══════════════ PREMIUM GITHUB PROFILE ═══════════════ -->
 
-<!--
-  GITHUB PROFILE README
-  Name: Kaleeswari V
-  Username: kaleeswari-v09
-  Theme: Premium Pink
--->
+\<p align="center">   \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:160B28,35:704080,70\:DB83C5,100\:F8BBD0&height=220&section=header&text=KALEESWARI%20V&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=DATA%20ANALYTICS%20%7C%20AI%20%7C%20TECHNOLOGY&descSize=18&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:160B28,35:704080,70\:DB83C5,100\:F8BBD0\&height=220\&section=header\&text=KALEESWARI%20V\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=DATA%20ANALYTICS%20%7C%20AI%20%7C%20TECHNOLOGY\&descSize=18\&descAlignY=60)"/> \</p>
 
-<!-- HEADER BANNER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn"/>
-</picture>
+\<div align="center">
 
-<!-- INTRO -->
-<h1 align="center">Hey there, I'm Kaleeswari V 👋</h1>
+# Hey there, I'm Kaleeswari V 👋
 
-<h3 align="center">
-  Aspiring Data Engineer | Data Analyst | Tech Enthusiast
-</h3>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=EF93C4&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Turning+Raw+Data+into+Meaningful+Insights;Exploring+Machine+Learning+%26+NLP+%F0%9F%A4%96;Building+Interactive+Data+Dashboards;Passionate+About+Ethical+AI+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=2500\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=750\&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Turning+Raw+Data+into+Meaningful+Insights;Exploring+Machine+Learning+%26+NLP+%F0%9F%A4%96;Building+Interactive+Data+Dashboards;Passionate+About+Ethical+AI+%E2%9C%A8)" alt="Typing SVG"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+into+Meaningful+Insights+%F0%9F%93%8A;Exploring+Data+Engineering+%F0%9F%9A%80;Building+Data-Driven+Projects+%F0%9F%92%BB;Learning+Something+New+Every+Day+%F0%9F%8C%B8" alt="Typing SVG"/>
-</p>
+\<br/>
 
-<!-- PROFILE BADGES -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaleeswari-v09&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/kaleeswari-v09?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=EF93C4" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/kaleeswari-v09?label=STARS&style=for-the-badge&color=FF69B4&labelColor=EF93C4" alt="Stars"/>
-</p>
+\<img src="[https://komarev.com/ghpvc/?username=kaleeswari-v09&style=for-the-badge&color=DB83C5&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=kaleeswari-v09\&style=for-the-badge\&color=DB83C5\&label=PROFILE+VIEWS)"/>
+\<img src="[https://img.shields.io/github/followers/kaleeswari-v09?style=for-the-badge&color=9B59B6&labelColor=160B28&logo=github&label=FOLLOWERS](https://img.shields.io/github/followers/kaleeswari-v09?style=for-the-badge\&color=9B59B6\&labelColor=160B28\&logo=github\&label=FOLLOWERS)"/>
+\<img src="[https://img.shields.io/github/stars/kaleeswari-v09?style=for-the-badge&color=EF93C4&labelColor=160B28&logo=github&label=STARS](https://img.shields.io/github/stars/kaleeswari-v09?style=for-the-badge\&color=EF93C4\&labelColor=160B28\&logo=github\&label=STARS)"/>
 
-<br/>
+\<br/>\<br/>
 
-<!-- ABOUT ME -->
-<h2 align="center">🌷 About Me</h2>
+\<a href="[https://kaleeswari-about-me.lovable.app](https://kaleeswari-about-me.lovable.app)">
+&#x20; \<img src="[https://img.shields.io/badge/MY%20PORTFOLIO-DB83C5?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/MY%20PORTFOLIO-DB83C5?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:kalaidev9306\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/CONTACT%20ME-9B59B6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT%20ME-9B59B6?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
 
-<table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
+\</div>
+
+---
+
+## 🌸 ABOUT ME
+
+\<table>
+\<tr>
+\<td width="65%" valign="middle">
 
 ### Hello, World! 👩‍💻
 
-I'm **Kaleeswari V**, a BCA graduate passionate about Data Analytics, Data Engineering and emerging technologies.
+I'm **Kaleeswari V**, a BCA graduate aspiring to build a career in **Data Analytics**.
 
-- 🎓 BCA Graduate (2026)
-- 📊 Aspiring Data Engineer
-- 🐍 Interested in Python, SQL & PySpark
-- 📈 Exploring Power BI and Data Visualization
-- 🤖 Interested in Machine Learning & Ethical AI
-- 🔍 Love discovering patterns hidden in data
-- 🌱 Continuously learning and improving my technical skills
-- 🤝 Open to collaborations and career opportunities
+I'm passionate about transforming raw data into meaningful insights, discovering hidden patterns and developing data-driven solutions that support business growth.
 
-**My Mission:** Transform raw data into meaningful insights and build impactful data-driven solutions.
+- 🎓 BCA Graduate – 2026
+- 📊 Aspiring Data Analyst
+- 🐍 Programming: Python & SQL
+- 📈 Data Visualization: Power BI, Excel
+- 🤖 Machine Learning & NLP Enthusiast
+- 🧠 Interested in Ethical AI practices
+- 🔍 Analytical and problem-solving mindset
+- 🤝 Open to learning and professional opportunities
 
-</td>
+**My Goal**
 
-<td width="35%" align="center" valign="middle">
-  <img src="./photo.jpg" width="230" alt="Kaleeswari V"/>
-  <br/>
-  <b>Kaleeswari V</b>
-  <br/>
-  <sub>Data Enthusiast 🌸</sub>
-</td>
-</tr>
-</table>
+To leverage data analytics and emerging technologies to solve real-world problems and improve organizational efficiency.
 
-<br/>
+\</td>
 
-<!-- TECH STACK -->
-<h2 align="center">💻 Tech Stack & Tools</h2>
+\<td width="35%" align="center" valign="middle">
 
-<p align="center">
-  <b>Programming Languages</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,mysql&theme=light" alt="Languages"/>
-</p>
+\<img src="./photo.jpg" width="220" alt="Kaleeswari V"/>
 
-<p align="center">
-  <b>Data Analysis & Visualization</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,mysql&theme=light" alt="Data Tools"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-</p>
+\<br/>\<br/>
 
-<p align="center">
-  <b>Machine Learning & NLP</b>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=flat-square"/>
-</p>
+**KALEESWARI V**
 
-<p align="center">
-  <b>Databases & Analytics</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=light"/>
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostHog-F9BD2B?style=flat-square&logo=posthog&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white"/>
-</p>
+\<sub>Data Analyst Aspirant\</sub>
 
-<p align="center">
-  <b>Developer Tools</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter&theme=light"/>
-</p>
+\<br/>
 
-<br/>
+\<img src="[https://img.shields.io/badge/LEARN-DB83C5?style=flat-square](https://img.shields.io/badge/LEARN-DB83C5?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/CREATE-9B59B6?style=flat-square](https://img.shields.io/badge/CREATE-9B59B6?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/GROW-FF69B4?style=flat-square](https://img.shields.io/badge/GROW-FF69B4?style=flat-square)"/>
 
-<!-- PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
+\</td>
+\</tr>
+\</table>
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+---
+
+## 💻 TECH STACK & TECHNOLOGIES
+
+\<div align="center">
+
+### Programming & Query Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,mysql&theme=dark](https://skillicons.dev/icons?i=python,mysql\&theme=dark)"/>
+
+\<br/>\<br/>
+
+### Data Analysis & Visualization
+
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+### Machine Learning & NLP
+
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/DistilBERT-8A63D2?style=for-the-badge](https://img.shields.io/badge/DistilBERT-8A63D2?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/NLP-FF69B4?style=for-the-badge](https://img.shields.io/badge/NLP-FF69B4?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+### Databases & Data Warehousing
+
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,sqlite\&theme=dark)"/>
+\<img src="[https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge\&logo=snowflake\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+### Analytics Tools
+
+\<img src="[https://img.shields.io/badge/PostHog-F9BD2B?style=for-the-badge&logo=posthog&logoColor=black](https://img.shields.io/badge/PostHog-F9BD2B?style=for-the-badge\&logo=posthog\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge\&logo=googleanalytics\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+### Developer Tools
+
+\<img src="[https://skillicons.dev/icons?i=jupyter,vscode,git,github&theme=dark](https://skillicons.dev/icons?i=jupyter,vscode,git,github\&theme=dark)"/>
+
+\</div>
+
+---
+
+## 🤖 AI & MACHINE LEARNING
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=12,20,24&height=100&section=header&text=Data%20Meets%20Artificial%20Intelligence&fontSize=22&fontColor=FFFFFF](https://capsule-render.vercel.app/api?type=rounded\&color=gradient\&customColorList=12,20,24\&height=100\&section=header\&text=Data%20Meets%20Artificial%20Intelligence\&fontSize=22\&fontColor=FFFFFF)"/>
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🧠 Machine Learning
+
+- Logistic Regression
+- Regression Models
+- Predictive Analysis
+- Data Preprocessing
+- Model Evaluation
+- Pattern Discovery
+
+\</td>
+\<td width="50%" valign="top">
+
+### 💬 Natural Language Processing
+
+- DistilBERT
+- Sentiment Analysis
+- Customer Support Ticket Analysis
+- Text-based Insights
+- Rule-based Escalation Risk Model
+
+\</td>
+\</tr>
+\</table>
+
+\<div align="center">
+
+`Machine Learning` · `NLP` · `Sentiment Analysis` · `Ethical AI`
+
+\</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/REAL%20WORLD%20PROJECTS-Data%20Driven%20Solutions-DB83C5?style=for-the-badge](https://img.shields.io/badge/REAL%20WORLD%20PROJECTS-Data%20Driven%20Solutions-DB83C5?style=for-the-badge)"/>
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 📊 Employee Attrition Analysis
 
-- Analyzed 1,470+ IBM HR records.
-- Performed EDA using Python and SQL.
-- Identified employee attrition patterns.
-- Built Logistic Regression model with 88%+ accuracy.
+\<img src="[https://img.shields.io/badge/MACHINE%20LEARNING-9B59B6?style=flat-square](https://img.shields.io/badge/MACHINE%20LEARNING-9B59B6?style=flat-square)"/>
 
-**Tech:** Python, MySQL, Pandas, Scikit-learn
+Analyzed and cleaned **1,470+ IBM HR records** to identify employee attrition patterns.
 
-</td>
-<td width="50%" valign="top">
+**Key Highlights**
 
-### 🤖 Customer Support Ticket Intelligence
+- Exploratory Data Analysis
+- Department, Salary & Overtime Analysis
+- Matplotlib & Seaborn Visualizations
+- Logistic Regression Model
+- 88%+ Prediction Accuracy
 
-- Analyzed 8,469 support tickets.
-- Used DistilBERT for sentiment analysis.
-- Developed escalation risk scoring.
-- Created interactive Power BI dashboard.
+**Technologies**
 
-**Tech:** Python, SQLite, NLP, Power BI
+`Python` `MySQL` `Pandas` `Scikit-learn`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td>
 
-### 🪪 Aadhaar Enrolment Analytics
+\<td width="50%" valign="top">
 
-- Cleaned and analyzed 983,051+ records.
-- Removed duplicates and standardized data.
-- Created interactive dashboard.
-- Explored state, district and age-group trends.
+### 🤖 AI-Powered Customer Support Ticket Intelligence Dashboard
 
-**Tech:** Python, Pandas, Power BI
+\<img src="[https://img.shields.io/badge/AI%20%2B%20NLP-DB83C5?style=flat-square](https://img.shields.io/badge/AI%20%2B%20NLP-DB83C5?style=flat-square)"/>
 
-</td>
-<td width="50%" valign="top">
+Analyzed **8,469 customer support tickets** using NLP and developed an interactive intelligence dashboard.
 
-### 🎓 EduFemi Online Learning Platform
+**Key Highlights**
 
-- Developed an online learning platform.
-- Created course pages and user interface.
-- Integrated an AI chatbot.
-- Designed quizzes and learning features.
+- DistilBERT Sentiment Analysis
+- Rule-based Escalation Risk Model
+- Customer Ticket Analysis
+- Sentiment & Risk Visualization
+- Resolution Status Dashboard
 
-**Tech:** HTML, CSS, JavaScript, AI Chatbot
+**Technologies**
 
-</td>
-</tr>
-</table>
+`Python` `SQLite` `DistilBERT` `Power BI`
 
-<p align="center">
-  <a href="https://github.com/kaleeswari-v09?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\</td>
+\</tr>
 
-<br/>
+\<tr>
+\<td colspan="2" valign="top">
 
-<!-- GITHUB STATS -->
-<h2 align="center">📊 GitHub Statistics</h2>
+### 🪪 Aadhaar Enrolment Data Analytics Dashboard
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kaleeswari-v09&show_icons=true&count_private=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=1A1020" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaleeswari-v09&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=1A1020" alt="Top Languages"/>
-</p>
+\<div align="center">
+\<img src="[https://img.shields.io/badge/LARGE%20DATASET%20ANALYSIS-9B59B6?style=flat-square](https://img.shields.io/badge/LARGE%20DATASET%20ANALYSIS-9B59B6?style=flat-square)"/>
+\</div>
 
-<br/>
+Cleaned and analyzed **983,051+ Aadhaar enrolment records** to uncover meaningful enrolment trends.
 
-<!-- STREAK -->
-<h2 align="center">🔥 Contribution Streak</h2>
+**Key Highlights**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kaleeswari-v09&theme=rose-pine&hide_border=true&background=1A1020&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
-</p>
+- Removed duplicate records
+- Validated and standardized state names
+- Created interactive Power BI dashboard
+- Developed KPIs and cross-filtering
+- Identified state-wise, district-wise and age-group enrolment trends
 
-<br/>
+**Technologies**
 
-<!-- ACTIVITY GRAPH -->
-<h2 align="center">📈 Contribution Activity</h2>
+`Python` `Pandas` `Power BI`
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kaleeswari-v09&bg_color=1A1020&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
+\</td>
+\</tr>
+\</table>
 
-<br/>
+\<div align="center">
 
-<!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 Watch My Contributions Come Alive!</h2>
+\<a href="[https://github.com/kaleeswari-v09?tab=repositories](https://github.com/kaleeswari-v09?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-View%20All%20Repositories-DB83C5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-View%20All%20Repositories-DB83C5?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kaleeswari-v09/kaleeswari-v09/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
-</p>
+\</div>
 
-<!--
-SETUP:
-Create .github/workflows/snake.yml
+---
 
-Add this GitHub Action:
+## 💼 INTERNSHIP EXPERIENCE
+
+\<div align="center">
+
+### Oasis Infobyte
+
+\<img src="[https://img.shields.io/badge/DATA%20ANALYST%20INTERN-9B59B6?style=for-the-badge](https://img.shields.io/badge/DATA%20ANALYST%20INTERN-9B59B6?style=for-the-badge)"/>
+
+**July 2026 – August 2026**
+
+\</div>
+
+Worked on **4+ real-world data analysis tasks**, including:
+
+- Retail Sales Exploratory Data Analysis
+- Sentiment Analysis
+- Fraud Detection
+- House Price Prediction
+
+Built and evaluated regression models on cleaned datasets, strengthening practical skills in data preprocessing, pattern discovery and business-focused reporting.
+
+---
+
+## 🎓 EDUCATION
+
+\<table>
+\<tr>
+\<td width="65%" valign="top">
+
+### Bachelor of Computer Applications
+
+**Dr. Kalaignar Government Arts College, Ayyarmalai**
+
+2023 – 2026
+
+\</td>
+\<td width="35%" align="center" valign="middle">
+
+### CGPA
+
+# 8.07
+
+\</td>
+\</tr>
+\<tr>
+\<td width="65%" valign="top">
+
+### Higher Secondary Certificate (HSC)
+
+**Maths and Computer Science**
+
+Government Higher Secondary School, Nadupatti
+
+2022 – 2023
+
+\</td>
+\<td width="35%" align="center" valign="middle">
+
+### Percentage
+
+# 78%
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🏆 CERTIFICATIONS
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/01-Foundation%20of%20Coding%20with%20Python-DB83C5?style=for-the-badge](https://img.shields.io/badge/01-Foundation%20of%20Coding%20with%20Python-DB83C5?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/02-SQL%20for%20Data%20Science-9B59B6?style=for-the-badge](https://img.shields.io/badge/02-SQL%20for%20Data%20Science-9B59B6?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/03-Power%20BI%20Micro%20Course-FF69B4?style=for-the-badge](https://img.shields.io/badge/03-Power%20BI%20Micro%20Course-FF69B4?style=for-the-badge)"/>
+
+\</div>
+
+---
+
+## 🌟 SOFT SKILLS
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/Analytical%20Thinking-DB83C5?style=for-the-badge](https://img.shields.io/badge/Analytical%20Thinking-DB83C5?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Leadership%20%26%20Teamwork-9B59B6?style=for-the-badge](https://img.shields.io/badge/Leadership%20%26%20Teamwork-9B59B6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Data--Driven%20Decision%20Making-FF69B4?style=for-the-badge](https://img.shields.io/badge/Data--Driven%20Decision%20Making-FF69B4?style=for-the-badge)"/>
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/Communication%20%26%20Mentoring-9B59B6?style=for-the-badge](https://img.shields.io/badge/Communication%20%26%20Mentoring-9B59B6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Problem%20Solving-DB83C5?style=for-the-badge](https://img.shields.io/badge/Problem%20Solving-DB83C5?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Public%20Speaking-FF69B4?style=for-the-badge](https://img.shields.io/badge/Public%20Speaking-FF69B4?style=for-the-badge)"/>
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/Community%20Engagement-9B59B6?style=for-the-badge](https://img.shields.io/badge/Community%20Engagement-9B59B6?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Adaptability-DB83C5?style=for-the-badge](https://img.shields.io/badge/Adaptability-DB83C5?style=for-the-badge)"/>
+
+\</div>
+
+---
+
+## 🌍 LEADERSHIP & COMMUNITY ENGAGEMENT
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 💜 Student Leader – IT Team
+
+**Gold Heart Foundation**
+
+- Led IT-related activities.
+- Conducted sessions for the team.
+- Participated in community outreach initiatives.
+- Demonstrated leadership and teamwork.
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🎤 Speaker
+
+- Delivered educational sessions.
+- Conducted motivational sessions.
+- Engaged with school and village students.
+- Strengthened communication and mentoring skills.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📈 GITHUB STATISTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=kaleeswari-v09&show_icons=true&hide_border=true&bg_color=160B28&title_color=EF93C4&icon_color=DB83C5&text_color=F8BBD0](https://github-readme-stats.vercel.app/api?username=kaleeswari-v09\&show_icons=true\&hide_border=true\&bg_color=160B28\&title_color=EF93C4\&icon_color=DB83C5\&text_color=F8BBD0)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kaleeswari-v09&layout=compact&hide_border=true&bg_color=160B28&title_color=EF93C4&text_color=F8BBD0](https://github-readme-stats.vercel.app/api/top-langs/?username=kaleeswari-v09\&layout=compact\&hide_border=true\&bg_color=160B28\&title_color=EF93C4\&text_color=F8BBD0)"/>
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=kaleeswari-v09&hide_border=true&background=160B28&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=DB83C5](https://streak-stats.demolab.com?user=kaleeswari-v09\&hide_border=true\&background=160B28\&ring=FF69B4\&fire=EF93C4\&currStreakLabel=F8BBD0\&sideLabels=F8BBD0\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=DB83C5)"/>
+
+\</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/kaleeswari-v09/kaleeswari-v09/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/kaleeswari-v09/kaleeswari-v09/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake"/>
+
+\</div>
+
+\<!--
+GITHUB ACTION SETUP
+
+Create:
+.github/workflows/snake.yml
 
 name: Generate Contribution Snake
 
 on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+&#x20; schedule:
+&#x20;   \- cron: "0 0 \* \* \*"
+&#x20; workflow_dispatch:
 
 permissions:
-  contents: write
+&#x20; contents: write
 
 jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
+&#x20; generate:
+&#x20;   runs-on: ubuntu-latest
+&#x20;   steps:
+&#x20;     \- name: Generate Snake
+&#x20;       uses: Platane/snk\@v3
+&#x20;       with:
+&#x20;         github_user_name: ${{ github.repository_owner }}
+&#x20;         outputs: |
+&#x20;           dist/github-contribution-grid-snake.svg
 
-      - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
+&#x20;     \- name: Deploy Snake
+&#x20;       uses: crazy-max/ghaction-github-pages\@v4
+&#x20;       with:
+&#x20;         target_branch: output
+&#x20;         build_dir: dist
+&#x20;       env:
+&#x20;         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+\-->
 
-<br/>
+---
 
-<!-- CONNECT -->
-<h2 align="center">💌 Let's Connect!</h2>
+## 📊 CONTRIBUTION ACTIVITY
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kaleeswari">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://tiktok.com/@YOUR_TIKTOK_USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white"/>
-  </a>
-  <a href="https://youtube.com/@YOUR_YOUTUBE_USERNAME">
-    <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-  <a href="mailto:kalaidev9306@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<div align="center">
 
-<p align="center">
-  🌐 <a href="https://kaleeswari-about-me.lovable.app">Visit My Portfolio</a>
-</p>
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=kaleeswari-v09&bg_color=160B28&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=kaleeswari-v09\&bg_color=160B28\&color=F8BBD0\&line=EF93C4\&point=FF69B4\&area=true\&hide_border=true\&custom_title=My%20GitHub%20Activity)"/>
 
-<br/>
+\</div>
 
-<!-- QUOTE -->
-<h2 align="center">🌸 My Philosophy</h2>
+---
 
-<p align="center">
-  <i>"Great things are done by a series of small things brought together."</i>
-  <br/>
-  <b>— Vincent van Gogh</b>
-</p>
+## 💌 LET'S CONNECT
 
-<br/>
+\<div align="center">
 
-<!-- FOOTER -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&animation=fadeIn"/>
-</p>
+\<a href="[https://www.linkedin.com/in/kaleeswari](https://www.linkedin.com/in/kaleeswari)">
+\<img src="[https://img.shields.io/badge/LinkedIn-DB83C5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-DB83C5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
-<h3 align="center">💗 Thanks for visiting my profile! 💗</h3>
+\<a href="[https://x.com/YOUR_X_USERNAME](https://x.com/YOUR_X_USERNAME)">
+\<img src="[https://img.shields.io/badge/X-9B59B6?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-9B59B6?style=for-the-badge\&logo=x\&logoColor=white)"/>
+\</a>
 
-<p align="center">
-  <i>Keep Learning • Keep Building • Keep Growing 🌷</i>
-</p>
+\<a href="[https://instagram.com/YOUR_INSTAGRAM_USERNAME](https://instagram.com/YOUR_INSTAGRAM_USERNAME)">
+\<img src="[https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://tiktok.com/@YOUR_TIKTOK_USERNAME](https://tiktok.com/@YOUR_TIKTOK_USERNAME)">
+\<img src="[https://img.shields.io/badge/TikTok-DB83C5?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-DB83C5?style=for-the-badge\&logo=tiktok\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://youtube.com/@YOUR_YOUTUBE_USERNAME](https://youtube.com/@YOUR_YOUTUBE_USERNAME)">
+\<img src="[https://img.shields.io/badge/YouTube-9B59B6?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-9B59B6?style=for-the-badge\&logo=youtube\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:kalaidev9306\@gmail.com">
+\<img src="[https://img.shields.io/badge/Gmail-FF69B4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-FF69B4?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<a href="[https://kaleeswari-about-me.lovable.app](https://kaleeswari-about-me.lovable.app)">
+\<img src="[https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-160B28?style=for-the-badge](https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-160B28?style=for-the-badge)"/>
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🌸 KEEP LEARNING. KEEP GROWING.
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=550&lines=Thank+you+for+visiting+my+profile!+%F0%9F%92%97;Turning+Curiosity+into+Creativity;Turning+Data+into+Insights+%F0%9F%93%8A;Building+My+Future+One+Project+at+a+Time+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=550\&lines=Thank+you+for+visiting+my+profile!+%F0%9F%92%97;Turning+Curiosity+into+Creativity;Turning+Data+into+Insights+%F0%9F%93%8A;Building+My+Future+One+Project+at+a+Time+%E2%9C%A8)" alt="Footer Typing Animation"/>
+
+\<br/>
+
+**Made with 💗 by Kaleeswari V**
+
+\</div>
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:160B28,35:704080,70\:DB83C5,100\:F8BBD0&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:160B28,35:704080,70\:DB83C5,100\:F8BBD0\&height=130\&section=footer)"/>
+\</p>
